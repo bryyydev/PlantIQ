@@ -1,0 +1,310 @@
+{
+  "source": "https://github.com/Rishit-dagli/Greenathon-Plant-AI/releases/download/v0.1.0/class_indices.json",
+  "numClasses": 38,
+  "labels": [
+    {
+      "index": 0,
+      "id": "apple-apple-scab",
+      "rawLabel": "Apple___Apple_scab",
+      "plant": "Apple",
+      "condition": "Apple Scab",
+      "isHealthy": false
+    },
+    {
+      "index": 1,
+      "id": "apple-black-rot",
+      "rawLabel": "Apple___Black_rot",
+      "plant": "Apple",
+      "condition": "Black Rot",
+      "isHealthy": false
+    },
+    {
+      "index": 2,
+      "id": "apple-cedar-apple-rust",
+      "rawLabel": "Apple___Cedar_apple_rust",
+      "plant": "Apple",
+      "condition": "Cedar Apple Rust",
+      "isHealthy": false
+    },
+    {
+      "index": 3,
+      "id": "apple-healthy",
+      "rawLabel": "Apple___healthy",
+      "plant": "Apple",
+      "condition": "Healthy",
+      "isHealthy": true
+    },
+    {
+      "index": 4,
+      "id": "blueberry-healthy",
+      "rawLabel": "Blueberry___healthy",
+      "plant": "Blueberry",
+      "condition": "Healthy",
+      "isHealthy": true
+    },
+    {
+      "index": 5,
+      "id": "cherry-powdery-mildew",
+      "rawLabel": "Cherry_(including_sour)___Powdery_mildew",
+      "plant": "Cherry",
+      "condition": "Powdery Mildew",
+      "isHealthy": false
+    },
+    {
+      "index": 6,
+      "id": "cherry-healthy",
+      "rawLabel": "Cherry_(including_sour)___healthy",
+      "plant": "Cherry",
+      "condition": "Healthy",
+      "isHealthy": true
+    },
+    {
+      "index": 7,
+      "id": "corn-maize-cercospora-leaf-spot-gray-leaf-spot",
+      "rawLabel": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "plant": "Corn (Maize)",
+      "condition": "Cercospora Leaf Spot (Gray Leaf Spot)",
+      "isHealthy": false
+    },
+    {
+      "index": 8,
+      "id": "corn-maize-common-rust",
+      "rawLabel": "Corn_(maize)___Common_rust_",
+      "plant": "Corn (Maize)",
+      "condition": "Common Rust",
+      "isHealthy": false
+    },
+    {
+      "index": 9,
+      "id": "corn-maize-northern-leaf-blight",
+      "rawLabel": "Corn_(maize)___Northern_Leaf_Blight",
+      "plant": "Corn (Maize)",
+      "condition": "Northern Leaf Blight",
+      "isHealthy": false
+    },
+    {
+      "index": 10,
+      "id": "corn-maize-healthy",
+      "rawLabel": "Corn_(maize)___healthy",
+      "plant": "Corn (Maize)",
+      "condition": "Healthy",
+      "isHealthy": true
+    },
+    {
+      "index": 11,
+      "id": "grape-black-rot",
+      "rawLabel": "Grape___Black_rot",
+      "plant": "Grape",
+      "condition": "Black Rot",
+      "isHealthy": false
+    },
+    {
+      "index": 12,
+      "id": "grape-esca-black-measles",
+      "rawLabel": "Grape___Esca_(Black_Measles)",
+      "plant": "Grape",
+      "condition": "Esca (Black Measles)",
+      "isHealthy": false
+    },
+    {
+      "index": 13,
+      "id": "grape-leaf-blight-isariopsis-leaf-spot",
+      "rawLabel": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+      "plant": "Grape",
+      "condition": "Leaf Blight (Isariopsis Leaf Spot)",
+      "isHealthy": false
+    },
+    {
+      "index": 14,
+      "id": "grape-healthy",
+      "rawLabel": "Grape___healthy",
+      "plant": "Grape",
+      "condition": "Healthy",
+      "isHealthy": true
+    },
+    {
+      "index": 15,
+      "id": "orange-huanglongbing-citrus-greening",
+      "rawLabel": "Orange___Haunglongbing_(Citrus_greening)",
+      "plant": "Orange",
+      "condition": "Huanglongbing (Citrus Greening)",
+      "isHealthy": false
+    },
+    {
+      "index": 16,
+      "id": "peach-bacterial-spot",
+      "rawLabel": "Peach___Bacterial_spot",
+      "plant": "Peach",
+      "condition": "Bacterial Spot",
+      "isHealthy": false
+    },
+    {
+      "index": 17,
+      "id": "peach-healthy",
+      "rawLabel": "Peach___healthy",
+      "plant": "Peach",
+      "condition": "Healthy",
+      "isHealthy": true
+    },
+    {
+      "index": 18,
+      "id": "bell-pepper-bacterial-spot",
+      "rawLabel": "Pepper_bell___Bacterial_spot",
+      "plant": "Bell Pepper",
+      "condition": "Bacterial Spot",
+      "isHealthy": false
+    },
+    {
+      "index": 19,
+      "id": "bell-pepper-healthy",
+      "rawLabel": "Pepper_bell___healthy",
+      "plant": "Bell Pepper",
+      "condition": "Healthy",
+      "isHealthy": true
+    },
+    {
+      "index": 20,
+      "id": "potato-early-blight",
+      "rawLabel": "Potato___Early_blight",
+      "plant": "Potato",
+      "condition": "Early Blight",
+      "isHealthy": false
+    },
+    {
+      "index": 21,
+      "id": "potato-late-blight",
+      "rawLabel": "Potato___Late_blight",
+      "plant": "Potato",
+      "condition": "Late Blight",
+      "isHealthy": false
+    },
+    {
+      "index": 22,
+      "id": "potato-healthy",
+      "rawLabel": "Potato___healthy",
+      "plant": "Potato",
+      "condition": "Healthy",
+      "isHealthy": true
+    },
+    {
+      "index": 23,
+      "id": "raspberry-healthy",
+      "rawLabel": "Raspberry___healthy",
+      "plant": "Raspberry",
+      "condition": "Healthy",
+      "isHealthy": true
+    },
+    {
+      "index": 24,
+      "id": "soybean-healthy",
+      "rawLabel": "Soybean___healthy",
+      "plant": "Soybean",
+      "condition": "Healthy",
+      "isHealthy": true
+    },
+    {
+      "index": 25,
+      "id": "squash-powdery-mildew",
+      "rawLabel": "Squash___Powdery_mildew",
+      "plant": "Squash",
+      "condition": "Powdery Mildew",
+      "isHealthy": false
+    },
+    {
+      "index": 26,
+      "id": "strawberry-leaf-scorch",
+      "rawLabel": "Strawberry___Leaf_scorch",
+      "plant": "Strawberry",
+      "condition": "Leaf Scorch",
+      "isHealthy": false
+    },
+    {
+      "index": 27,
+      "id": "strawberry-healthy",
+      "rawLabel": "Strawberry___healthy",
+      "plant": "Strawberry",
+      "condition": "Healthy",
+      "isHealthy": true
+    },
+    {
+      "index": 28,
+      "id": "tomato-bacterial-spot",
+      "rawLabel": "Tomato___Bacterial_spot",
+      "plant": "Tomato",
+      "condition": "Bacterial Spot",
+      "isHealthy": false
+    },
+    {
+      "index": 29,
+      "id": "tomato-early-blight",
+      "rawLabel": "Tomato___Early_blight",
+      "plant": "Tomato",
+      "condition": "Early Blight",
+      "isHealthy": false
+    },
+    {
+      "index": 30,
+      "id": "tomato-late-blight",
+      "rawLabel": "Tomato___Late_blight",
+      "plant": "Tomato",
+      "condition": "Late Blight",
+      "isHealthy": false
+    },
+    {
+      "index": 31,
+      "id": "tomato-leaf-mold",
+      "rawLabel": "Tomato___Leaf_Mold",
+      "plant": "Tomato",
+      "condition": "Leaf Mold",
+      "isHealthy": false
+    },
+    {
+      "index": 32,
+      "id": "tomato-septoria-leaf-spot",
+      "rawLabel": "Tomato___Septoria_leaf_spot",
+      "plant": "Tomato",
+      "condition": "Septoria Leaf Spot",
+      "isHealthy": false
+    },
+    {
+      "index": 33,
+      "id": "tomato-spider-mites-two-spotted-spider-mite",
+      "rawLabel": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "plant": "Tomato",
+      "condition": "Spider Mites (Two-spotted Spider Mite)",
+      "isHealthy": false
+    },
+    {
+      "index": 34,
+      "id": "tomato-target-spot",
+      "rawLabel": "Tomato___Target_Spot",
+      "plant": "Tomato",
+      "condition": "Target Spot",
+      "isHealthy": false
+    },
+    {
+      "index": 35,
+      "id": "tomato-tomato-yellow-leaf-curl-virus",
+      "rawLabel": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "plant": "Tomato",
+      "condition": "Tomato Yellow Leaf Curl Virus",
+      "isHealthy": false
+    },
+    {
+      "index": 36,
+      "id": "tomato-tomato-mosaic-virus",
+      "rawLabel": "Tomato___Tomato_mosaic_virus",
+      "plant": "Tomato",
+      "condition": "Tomato Mosaic Virus",
+      "isHealthy": false
+    },
+    {
+      "index": 37,
+      "id": "tomato-healthy",
+      "rawLabel": "Tomato___healthy",
+      "plant": "Tomato",
+      "condition": "Healthy",
+      "isHealthy": true
+    }
+  ]
+}
